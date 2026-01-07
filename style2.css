@@ -1,0 +1,121 @@
+.double {
+    border-style: double;
+    color: hsl(214, 97%, 24%);
+    text-align: center;
+    margin-right: 30%;
+    margin-left: 30%;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 17px;
+}
+
+th,td {
+  padding: 15px; /* Applies 10px padding to all sides of all table cells */
+}
+
+/* To apply different padding to specific columns: */
+td:nth-child(1) { /* Targets the first column */
+  padding-right: 15px;
+    padding-left: 15px;
+}
+
+td:nth-child(2) { /* Targets the second column */
+  padding-left: 15px;
+}
+
+h1 {
+  text-shadow: 2px 2px rgb(133, 130, 130);
+  color:#000000
+}
+
+th {
+  letter-spacing: 3px;
+}
+
+p {
+  text-transform: uppercase;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+h2, p {
+  margin: 10px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333333;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover:not(.active) {
+  background-color: #111111;
+}
+
+ul li a.active {
+  background-color: #04AA6D;
+}
+
+.dropbtn {
+  background-color: #5bd9ff;
+  color: rgb(0, 0, 0);
+  padding: 16px;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+  border-radius: 100px;
+}
+
+.dropdown {
+  position: relative;
+  border-style: double;
+  border-color:#f07979;
+  border-radius: 100px;
+  text-align: center;
+  margin-left: 314px;
+  margin-right: 314px;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #ffffff;
+  min-width: 200px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #d8d8d8;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown:hover .dropbtn {
+  background-color: #aef8b0;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}

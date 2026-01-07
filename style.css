@@ -1,0 +1,121 @@
+h1.double {
+    border-style: double;
+    margin-right: 20%;
+    margin-left: 20%;
+    margin-top: 15%;
+    padding-top: 5%;
+    padding-bottom: 5%;
+    text-align: center;
+    color: hsl(214, 97%, 24%)
+}
+
+p.outset {
+    border-style: outset;
+    margin-right: 35%;
+    margin-left: 35%;
+    padding-top: 2%;
+    padding-bottom: 2%;
+    text-align: center;
+    color: rgb(4, 0, 255)
+}
+
+ul.ridge {
+    border-style: ridge;
+    margin-right: 30%;
+    margin-left: 30%;
+    text-align: center;
+    color: #000000;
+    background-color: #defffb
+}
+
+body {
+    background-image: url(1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+h2, p {
+  margin: 10px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333333;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover:not(.active) {
+  background-color: #111111;
+}
+
+ul li a.active {
+  background-color: #f07979;
+}
+
+.dropbtn {
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+  padding: 16px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 100px;
+  font-size: 16px;
+}
+
+.dropdown {
+  position: relative;
+  border-style: double;
+  border-color:#f07979;
+  border-radius: 100px;
+  text-align: center;
+  margin-left: 314px;
+  margin-right: 314px;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 200px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown:hover .dropbtn {
+  background-color: #aef8b0;
+  font-size: 17px; 
+}
